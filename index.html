@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seatwork 1</title>
+
+
+</head>
+<body>
+
+<style>
+
+.wrapper{
+    flex: 1;
+    height:flex-grow;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding: 20px 0;
+}
+
+.panel{
+    width:620px;
+    padding:25px;
+    border-radius:12px;
+    background:rgba(44, 89, 203, 0.584);
+    backdrop-filter:blur(5px);
+    display:flex;
+    gap:25px;
+    color:rgb(0, 0, 0);
+}
+
+
+
+.right{
+    flex:1;
+}
+.right input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:none;
+    border-radius:4px;
+}
+
+.small{
+    font-size:12px;
+}
+
+.createBtn{
+    background:#2fc3e6;
+    color:rgb(255, 255, 255);
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:5px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="wrapper">
+<div class="panel">
+
+   
+
+   
+    <div class="right">
+        <form onsubmit="authenticate()">
+
+        <label> Username: </label>
+        <input type="text" id="uname" placeholder="Enter Username" required>
+        
+
+        <script>
+            function authenticate(){
+                var username = document.getElementById('uname').value;
+
+                if(username === 'sampleuser67'){
+                    alert ("Welcome " + username);
+                }else {
+                    alert("Invalid Username");
+                }
+
+                
+                }
+
+             
+
+            
+
+                
+
+            
+            
+        </script>
+
+        <br>
+
+        <form onsubmit="authenticate()">
+
+        <label> Password: </label>
+        <input type="text" id="pword" placeholder="Enter Password" required>
+        <input type="submit" value="Login">
+
+        <script>
+            function authenticate(){
+                var password = document.getElementById('pword').value;
+
+                if(password === '12345678'){
+                    alert ("Welcome " + username);
+                }else {
+                    alert("Invalid Password");
+                }
+
+                
+                }
+            
+        </script>
+
+    </form>
+
+    </form>
+
+    </div>
+
+</div>
+</div>
+
+
+
+</body>
+</html>
+
